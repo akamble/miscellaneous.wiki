@@ -3,7 +3,6 @@ Welcome to the miscellaneous wiki!
 1. Finicity pair finding  interview coding problem
 
 Coding Challenge
-
      In this coding challenge you will be assessed on your ability to solve problems, the cleanliness of your code, and your testing skills.
 
 The Challenge:  
